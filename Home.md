@@ -1,11 +1,10 @@
-Welcome to the guia-me-privacidade wiki!
+Welcome to the guia-me-privacidade!
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Política de Privacidade - GuiaMe</title>
-</head>
+  </head>
 <body>
     <h1>Política de Privacidade do Aplicativo GuiaMe</h1>
     <p>Bem-vindo ao <strong>GuiaMe</strong>! .</p>
